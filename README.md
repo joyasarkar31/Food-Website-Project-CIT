@@ -1,2 +1,2 @@
 # Food-Website-Project-CIT
-It is a website based on a food ordering system
+https://joyasarkar31.github.io/Food-Website-Project-CIT/
